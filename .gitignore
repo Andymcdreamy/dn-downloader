@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Project specific
+downloads/
+bin/
+m4a_files/
+*.mp3
+*.m4a
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

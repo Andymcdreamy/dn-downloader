@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DN Downloader</title>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Style -->
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>DN Downloader</h1>
+
+      <!-- Format Selector -->
+      <div class="format-selector">
+        <div
+          class="format-option selected"
+          id="opt-video"
+          onclick="selectFormat('video')"
+        >
+          <i class="fas fa-video"></i>
+          <div class="format-label">Video (MP4)</div>
+        </div>
+        <div
+          class="format-option"
+          id="opt-audio"
+          onclick="selectFormat('audio')"
+        >
+          <i class="fas fa-music"></i>
+          <div class="format-label">Audio (MP3)</div>
+        </div>
+      </div>
+
+      <!-- Inputs -->
+      <div class="search-box">
+        <i class="fas fa-link search-icon"></i>
+        <input
+          type="text"
+          id="url-input"
+          placeholder="Paste YouTube link here..."
+        />
+      </div>
+
+      <!-- Status & Progress -->
+      <div class="status-container" id="status-container">
+        <div class="video-info" id="video-card" style="display: none">
+          <img id="thumb" class="thumbnail" src="" />
+          <div class="video-title" id="video-title">Title</div>
+        </div>
+
+        <div id="status-text">Processing...</div>
+        <div class="loader" id="loader">
+          <div class="loader-bar"></div>
+        </div>
+      </div>
+
+      <!-- Button -->
+      <button class="btn" id="download-btn" onclick="startProcess()">
+        START DOWNLOAD
+      </button>
+    </div>
+
+    <!-- Logic -->
+    <script src="/static/logic.js?v=999"></script>
+  </body>
+</html>
